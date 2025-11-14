@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "TxC_GTFS_Converter": {
+      "commandName": "Project",
+      "commandLineArgs": "18959 .\\gtfs d1073e132f045bebf55072d0274dc91880a2e257"
+    }
+  }
+}

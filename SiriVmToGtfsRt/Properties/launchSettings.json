@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SiriVmToGtfsRt": {
+      "commandName": "Project",
+      "commandLineArgs": "15549 .\\gtfs-r d1073e132f045bebf55072d0274dc91880a2e257"
+    }
+  }
+}

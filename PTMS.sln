@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TxC_GTFS_Converter", "TxC_GTFS_Converter\TxC_GTFS_Converter.csproj", "{5548A3E0-45FF-4B38-8D60-1E21F87AF3AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SiriVmToGtfsRt", "SiriVmToGtfsRt\SiriVmToGtfsRt.csproj", "{76EEF5B6-8321-4ED9-9C50-5D9AE4A151A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5548A3E0-45FF-4B38-8D60-1E21F87AF3AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5548A3E0-45FF-4B38-8D60-1E21F87AF3AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5548A3E0-45FF-4B38-8D60-1E21F87AF3AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5548A3E0-45FF-4B38-8D60-1E21F87AF3AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76EEF5B6-8321-4ED9-9C50-5D9AE4A151A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76EEF5B6-8321-4ED9-9C50-5D9AE4A151A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76EEF5B6-8321-4ED9-9C50-5D9AE4A151A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76EEF5B6-8321-4ED9-9C50-5D9AE4A151A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8BE8BBE4-9855-423A-9175-000C087603E1}
+	EndGlobalSection
+EndGlobal
